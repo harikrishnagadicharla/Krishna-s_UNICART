@@ -1,0 +1,51 @@
+[
+  {
+    "id": "1",
+    "name": "Electronics",
+    "slug": "electronics",
+    "description": "Latest gadgets and electronic devices",
+    "icon": "Laptop",
+    "color": "bg-blue-500"
+  },
+  {
+    "id": "2",
+    "name": "Fashion",
+    "slug": "fashion",
+    "description": "Trendy clothing and accessories",
+    "icon": "Shirt",
+    "color": "bg-pink-500"
+  },
+  {
+    "id": "3",
+    "name": "Home & Living",
+    "slug": "home-living",
+    "description": "Everything for your home",
+    "icon": "Home",
+    "color": "bg-green-500"
+  },
+  {
+    "id": "4",
+    "name": "Sports",
+    "slug": "sports",
+    "description": "Fitness and sports equipment",
+    "icon": "Dumbbell",
+    "color": "bg-orange-500"
+  },
+  {
+    "id": "5",
+    "name": "Beauty",
+    "slug": "beauty",
+    "description": "Cosmetics and personal care",
+    "icon": "Sparkles",
+    "color": "bg-purple-500"
+  },
+  {
+    "id": "6",
+    "name": "Books",
+    "slug": "books",
+    "description": "Books and magazines",
+    "icon": "BookOpen",
+    "color": "bg-indigo-500"
+  }
+]
+
